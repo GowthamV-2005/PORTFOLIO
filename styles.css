@@ -63,7 +63,7 @@ a:hover {
 nav ul {
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 10px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -92,6 +92,10 @@ main {
   max-width: 1000px;
   margin: 2rem auto;
   padding: 0 1rem;
+}
+
+.hero-section{
+  background-color: #000000;
 }
 
 section {
